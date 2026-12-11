@@ -507,6 +507,7 @@ nav.scrolled .lang-toggle:hover { color: var(--bronze); border-color: var(--bron
   transition: all 0.3s ease;
 }
 .lang-toggle-menu:hover { border-color: var(--bronze); color: var(--bronze); }
+@media (min-width: 769px) { .nav-links .nav-lang-mobile { display: none; } }
 
 .footer-lang-toggle {
   display: inline-block; margin-top: 1.25rem;
@@ -532,7 +533,7 @@ nav.scrolled .lang-toggle:hover { color: var(--bronze); border-color: var(--bron
     <li><a href="#experience" onclick="closeMenu()" data-i18n="nav.experience">Experience</a></li>
     <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
     <li><a href="#booking" class="nav-cta" onclick="closeMenu()" data-i18n="nav.book_now">Book Now</a></li>
-    <li><button class="lang-toggle-btn lang-toggle-menu" id="langToggleMobile" onclick="switchLang(currentLang === 'en' ? 'fr' : 'en'); closeMenu();">FR</button></li>
+    <li class="nav-lang-mobile"><button class="lang-toggle-btn lang-toggle-menu" id="langToggleMobile" onclick="switchLang(currentLang === 'en' ? 'fr' : 'en'); closeMenu();">FR</button></li>
   </ul>
   <button class="lang-toggle lang-toggle-btn" id="langToggle" aria-label="Switch language">FR</button>
   <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
